@@ -4,7 +4,7 @@ Open index.html in a browser or upload the complete folder contents to your web 
 
 Included:
 - Responsive home, destinations, packages, about, contact and booking pages.
-- 21 separate destination pages.
+- 14 separate destination pages.
 - Home sections rebuilt from your old-site screenshots; cropped photos in assets/; new logo is assets/logo-full.png and logo-mark.png.
 - Package rates are sample figures: edit them in packages.js.
 - Booking enquiry form opens a pre-filled WhatsApp message to +91 6260537027.
